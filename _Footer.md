@@ -1,0 +1,1 @@
+Decorar el footer con lo necesario al caso.
